@@ -89,8 +89,8 @@ host.appendChild(b);});})();</script>
               content our applications process is a file or input that
               <strong>you explicitly open</strong>. PacketScope reads packet-capture
               files (<code>.pcap</code> / <code>.pcapng</code>) that you select
-              through the Android system file picker or open with PacketScope from
-              another app, and keeps a private copy of each one on your device so it
+              through the Android system file picker, open with PacketScope from
+              another app or share to PacketScope, and keeps a private copy of each one on your device so it
               can be reopened later (Section 3 says how long, and how to delete it).
               Those captures are parsed entirely on your device. No part of a
               capture — no packet, no payload, no address, no filename — is
@@ -161,7 +161,8 @@ host.appendChild(b);});})();</script>
               </li>
               <li>
                   <strong>The recent-files list and bookmarks</strong>: the file
-                  name and storage location of your last 10 captures, and the
+                  name, storage location, size and time last opened of your last
+                  10 captures, and the
                   packet numbers you bookmarked in each.
               </li>
               <li>
@@ -193,12 +194,14 @@ host.appendChild(b);});})();</script>
           <p>
               To delete one capture, tap the delete icon ("Forget file") next to it
               in the recent-files list: this deletes PacketScope's stored copy of
-              that capture and its bookmarks, and removes it from the list. The
-              original file you picked is not touched. Clearing the app's storage
+              that capture and its bookmarks, and removes it from the list, once
+              the few seconds in which you can tap Undo have passed. The original
+              file you picked is not touched. Clearing the app's storage
               (<em>Android Settings → Apps → PacketScope → Storage → Clear
               storage</em>) or uninstalling the app deletes everything listed
-              above. PacketScope opts out of Android's cloud backup, so none of it
-              is copied to your Google account's backup.
+              above. PacketScope opts out of Android's cloud backup and of its
+              device-to-device transfer, so none of it is copied to your Google
+              account's backup or to a new phone you set up from this one.
           </p>
           <p>
               We do not operate any servers that store user data, and we do not
@@ -218,8 +221,8 @@ host.appendChild(b);});})();</script>
                   any permission to read your device's storage, and cannot browse
                   it. It opens files through the Storage Access Framework on every
                   Android version it supports: whether you pick a file in the system
-                  file picker or another app hands one over with "Open with",
-                  Android gives PacketScope access to that one file only.
+                  file picker or another app hands one over with "Open with" or
+                  its share button, Android gives PacketScope access to that one file only.
               </li>
               <li>
                   <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: in
@@ -298,7 +301,10 @@ host.appendChild(b);});})();</script>
                   stored locally and shared with ad vendors in accordance with the
                   IAB Transparency &amp; Consent Framework. PacketScope does not
                   initialise the Google Mobile Ads SDK, or request any ad, until
-                  this tool reports that ads may be requested.
+                  this tool reports that ads may be requested. If you own the
+                  ad-free upgrade, PacketScope shows no ads and so does not ask for
+                  consent; a choice you made before buying it can still be changed
+                  in <em>About → Ad privacy options</em>.
               </li>
               <li>
                   <strong>Google Play Billing</strong> — processes the one-time
