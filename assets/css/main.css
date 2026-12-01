@@ -346,3 +346,51 @@ a:hover { color:var(--accent-hover); }
      every in-page link lands with its heading hidden behind the bar */
   section[id] { scroll-margin-top:8.5rem; }
 }
+
+/* -------------------------------------------------------- privacy policy -- */
+/* A long legal text: one reading column, every colour from the semantic
+   tokens so it reads the same in light and dark, and nothing allowed wider
+   than a phone screen (long words, links and code wrap rather than push the
+   page sideways, which made mobile browsers zoom the whole page out). */
+.policy-page { padding-block:3rem 4rem; }
+.policy { max-width:var(--measure); overflow-wrap:break-word; }
+.policy h1 {
+  margin:0 0 0.4rem; font-family:var(--font-read);
+  font-size:clamp(2rem,5vw,2.6rem); font-weight:600; line-height:1.1;
+  letter-spacing:-0.02em; color:var(--text);
+}
+.policy h2 {
+  margin:2.4rem 0 0.7rem; padding-bottom:0.35rem;
+  font-family:var(--font-read); font-size:clamp(1.3rem,3vw,1.55rem);
+  font-weight:600; line-height:1.25; letter-spacing:-0.01em;
+  color:var(--text); border-bottom:1px solid var(--border);
+}
+.policy h3 {
+  margin:1.6rem 0 0.4rem; font-family:var(--font-ui);
+  font-size:1rem; font-weight:600; color:var(--text);
+}
+.policy p, .policy li { color:var(--text-muted); }
+.policy strong { color:var(--text); font-weight:600; }
+.policy ul { padding-left:1.3rem; }
+.policy li { margin-bottom:0.45rem; }
+.policy li::marker { color:var(--text-faint); }
+.policy a { overflow-wrap:anywhere; }
+.policy code {
+  font-family:var(--font-mono); font-size:0.86em; padding:0.05em 0.35em;
+  color:var(--text); background:var(--surface-sunk);
+  border:1px solid var(--border-soft); border-radius:3px;
+}
+.policy-updated {
+  margin:0 0 2rem; font-family:var(--font-mono); font-size:0.75rem;
+  letter-spacing:0.04em; color:var(--text-faint);
+}
+.policy-scope {
+  margin:1.5rem 0 2rem; padding:1rem 1.15rem; color:var(--text-muted);
+  background:var(--surface-sunk); border-left:3px solid var(--accent);
+  border-radius:0 3px 3px 0;
+}
+.policy-footnote {
+  margin-top:3rem; padding-top:1rem; border-top:1px solid var(--border);
+  font-family:var(--font-ui); font-size:0.85rem; color:var(--text-faint);
+}
+@media (max-width:620px) { .policy-page { padding-block:2rem 3rem; } }
